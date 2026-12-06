@@ -124,4 +124,7 @@ body.touch .story { font-size: 13px; line-height: 1.8; margin: 10px 0; }
   body.touch #hud-bottom { top: auto; bottom: calc(130px + env(safe-area-inset-bottom)); width: 90vw; }
   body.touch #weapon { width: 40vw; right: 26vw; }
   body.touch #rotate-hint { top: auto; bottom: calc(8px + env(safe-area-inset-bottom)); }
+  /* 縦向きでは左右の操作ヒントが重ならないよう、左右に分けて配置 */
+  #stick-hint, #look-hint { max-width: 40vw; bottom: calc(44% + env(safe-area-inset-bottom)); }
+  #look-hint { left: auto; right: calc(6% + env(safe-area-inset-right)); transform: none; text-align: right; }
 }

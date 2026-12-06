@@ -1349,7 +1349,7 @@ export class Game {
       e.bobT += dt;
       let y = st.yOffset + st.scale[1] / 2;
       if (e.kind === 'ghost') y += Math.sin(e.bobT * 1.8) * 0.18;
-      else if (e.kind === 'cat') y += Math.abs(Math.sin(e.bobT * 6)) * 0.03;
+      else if (e.kind === 'cat') y += Math.sin(e.bobT * 2.6) * 0.1; // 溶けかけた猫は宙に浮いて進む（スマホでも見やすい高さ）
       e.sprite.position.set(e.x, y, e.z);
       const b = clamp(1.25 - d / BALANCE.render.spriteDarkenDistance, 0.12, 1);
       e.hitT = Math.max(0, e.hitT - dt);

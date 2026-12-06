@@ -216,7 +216,7 @@ export const BALANCE = {
       cat: {
         name: '溶けかけた猫', hp: 16, wanderSpeed: 1.3, chaseSpeed: 3.1, damage: 5,
         attackCooldown: 0.8, attackRange: 1.2, xp: 7, spawnWeight: 2,
-        scale: [0.95, 0.75], yOffset: 0, soundInterval: [2.5, 4.5], passWalls: false,
+        scale: [0.95, 0.75], yOffset: 0.75, soundInterval: [2.5, 4.5], passWalls: false,
       },
       ghost: {
         name: '浮遊するお化け', hp: 30, wanderSpeed: 0.5, chaseSpeed: 1.05, damage: 8,
